@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>حذيفة - الرئيسية</title>
+</head>
+<body>
+    
+    <!-- شريط التنقل الثابت المشترك -->
+    <nav>
+        <a href="index.html" class="logo">حذ<span>يفة</span></a>
+        <button class="menu-btn" id="menuToggle">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul class="h-ul" id="navMenu">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="pubg.html">العب ببجي</a></li>
+            <li><a href="courses.html">الدورات التعليمية</a></li>
+            <li><a href="contact.html">التحميلات والتواصل</a></li>
+            <li><a href="about.html"> من انا؟ </a></li>
+            <li><a href="https://www.youtube.com/channel/UCTTCR-QKvi-Yh9EYBGcEa7g" target="_blank" class="sub-btn">اشترك في القناة</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <div class="header-container">
+            <div class="carousel-wrapper">
+                <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel"> 
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="images/image_a0570893.png" class="d-block w-100" alt="الشريحة الأولى">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/image_60c236f9.png" class="d-block w-100" alt="الشريحة الثانية">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/ChatGPT Image Feb 21, 2026, 10_41_59 PM.png" class="d-block w-100" alt="الشريحة الثالثة">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </button>
+                </div>
+            </div>
+            <div class="content-text">
+                <h1>مرحباً، أنا حذيفة</h1>
+                <p>صانع محتوى تقني ومبرمج ألعاب ومواقع إلكترونية</p>
+                <div class="btn-group">
+                    <a href="pubg.html" class="action-btn">قسم ببجي موبايل</a>
+                    <a href="courses.html" class="action-btn outline">تصفح الكورسات</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- قسم الفيديوهات الضخم الجديد -->
+    <section class="main-section">
+        <h2 class="section-title">آخر ما تم نشره على القناة</h2>
+        <p class="section-subtitle">تابع أحدث الشروحات والالعاب مباشرة من هنا</p>
+        
+        <div class="video-grid">
+            <!-- الكارد الأول -->
+            <div class="video-card">
+                <div class="video-container">
+                    <iframe src="https://youtube.com" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <h3>عرض تعريفي بالقناة ومحتواها التعليمي</h3>
+                <p>تعرف على خريطة القناة والدورات القادمة في البرمجة والألعاب.</p>
+            </div>
+
+            <!-- الكارد الثاني (يمكنك تغيير الـ ID بعد embed/) -->
+            <div class="video-card">
+                <div class="video-container">
+                    <iframe src="https://youtube.com" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <h3>أسهل طريقة لتعلم لغة سكراتش للمبتدئين</h3>
+                <p>شرح تفصيلي ومبسط لإنشاء أول لعبة لك خطوة بخطوة.</p>
+            </div>
+
+            <!-- الكارد الثالث (يمكنك تغيير الـ ID بعد embed/) -->
+            <div class="video-card">
+                <div class="video-container">
+                    <iframe src="https://youtube.com" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <h3>مواجهات حماسية وجلد في ببجي موبايل</h3>
+                <p>تكتيكات احترافية لرفع التقييم والوصول إلى الكونكر بسعر عالي.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <p>&copy; 2026 جميع الحقوق محفوظة لمنصة حذيفة التعليمية</p>
+    </footer>
+
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            document.getElementById('navMenu').classList.toggle('show-menu');
+        });
+    </script>
+</body>
+</html>
+
+
